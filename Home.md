@@ -59,7 +59,7 @@ Each prototype, being a reflection of our conceptual model and understanding of 
 ## Relevant Theory
 
 ## Limitations
-Due to the complex, divisive, unfamiliar and personal nature of this emotional communication paradigm, we needed to constantly explore the problem space and refine our understanding by exposing target users to possible solutions and getting their feedback. We attempted to address this by utilizing the design walkthrough evaluation method when testing prototypes which allowed flexibility. Regardless, we still received extremely polarising feedback from target users which meant that significant consideration, and at times compromise, was needed when designing a solution. 
+Due to the complex, divisive, unfamiliar and personal nature of this emotional communication paradigm, we needed to constantly explore the problem space and refine our understanding by exposing target users to possible solutions and getting their feedback. We attempted to address this by utilizing the design walkthrough evaluation method when testing prototypes which allowed flexibility. Regardless, we still received extremely polarising feedback from target users which meant that significant consideration, and at times compromise, was needed when designing a solution and many aspects of the concept were unable to be sufficiently explored. 
 
 
 ## Team Member Contributions
