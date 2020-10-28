@@ -37,7 +37,7 @@ Following a paper prototype user testing session and the Week 8 Stand-up, we rec
 In response to the feedback, the core concept experienced high-level changes which were implemented in a medium-fidelity prototype produced in Unity2D, with the intended system interface and basic functionality. 
 
 Interface mockups which incorporated the design changes were also created as a guide for the functional prototype design. 
-![Phase 2 Mockups]([Imgur](https://imgur.com/QbhDsHn))
+[Imgur](https://imgur.com/QbhDsHn.png)
 
 We again received constructive feedback from user testing sessions and the Week 10 Stand-up that further refined our future areas for further consideration. Some concerns remained from the previous iteration such as privacy issues and the emotional state presentation. The complete list of areas warranting further consideration for the next phase was developed:
 * Provide information to inform users on what the system actually detects
