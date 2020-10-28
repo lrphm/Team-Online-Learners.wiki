@@ -27,7 +27,9 @@ In order to identify design opportunities and propose a successful design soluti
 
 ## Prototypes
 
-The first iteration of Mindful Learning was a low-fidelity paper prototype to allow for efficient testing and rapid feedback. 
+The first iteration of Mindful Learning was a low-fidelity paper prototype to allow for efficient testing and rapid feedback.This prototype was evaluated with target users through a design walkthrough in order to further refine our user requirements and understanding of the problem space.
+
+PAPER PROTOTYPE IMAGE 
 
 Following a paper prototype user testing session and the Week 8 Stand-up, we received insightful feedback that led us to focus on addressing the following points:
 * Revised presentation of emotional state 
@@ -36,10 +38,12 @@ Following a paper prototype user testing session and the Week 8 Stand-up, we rec
 
 In response to the feedback, the core concept experienced high-level changes which were implemented in a medium-fidelity prototype produced in Unity2D, with the intended system interface and basic functionality. 
 
+MID-FID PROTOTYPE IMAGE
+
 Interface mockups which incorporated the design changes were also created as a guide for the functional prototype design. 
 [Imgur](https://imgur.com/QbhDsHn.png)
 
-We again received constructive feedback from user testing sessions and the Week 10 Stand-up that further refined our future areas for further consideration. Some concerns remained from the previous iteration such as privacy issues and the emotional state presentation. The complete list of areas warranting further consideration for the next phase was developed:
+We again received constructive feedback from user testing sessions and the Week 10 Stand-up that further refined our future areas for further consideration. Some concerns remained from the previous iteration such as privacy issues and the emotional state presentation. The complete list of areas warranting further consideration for the next phase was developed after an analysis of the evaluation results:
 * Provide information to inform users on what the system actually detects
 * Revise emotional state presentation
 * Continue to focus on in-meeting reporting 
