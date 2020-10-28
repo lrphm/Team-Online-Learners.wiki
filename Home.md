@@ -29,17 +29,17 @@ In order to identify design opportunities and propose a successful design soluti
 The first iteration of Mindful Learning was a low-fidelity paper prototype to allow for efficient testing and rapid feedback. 
 
 Following a paper prototype user testing session and the Week 8 Stand-up, we received insightful feedback that led us to focus on addressing the following points:
-Revised presentation of emotional state 
-Heavy focus on an in-meeting approach as opposed to the previous reflective approach
-Some form of guidance on how to respond to emotional spikes
+* Revised presentation of emotional state 
+* Heavy focus on an in-meeting approach as opposed to the previous reflective approach
+* Some form of guidance on how to respond to emotional spikes
 
 In response to the feedback, the core concept experienced high-level changes which were implemented in a medium-fidelity prototype produced in Unity2D, with the intended system interface and basic functionality. 
 
 We again received constructive feedback from user testing sessions and the Week 10 Stand-up that further refined our future areas for further consideration. Some concerns remained from the previous iteration such as privacy issues and the emotional state presentation. The complete list of areas warranting further consideration for the next phase was developed:
-Provide information to inform users on what the system actually detects
-Revise emotional state presentation
-Continue to focus on in-meeting reporting 
-Continue to explore emotional spike ‘notification’
+* Provide information to inform users on what the system actually detects
+* Revise emotional state presentation
+* Continue to focus on in-meeting reporting 
+* Continue to explore emotional spike ‘notification’
 
 These areas guided the final design phase, where a revised interface mockup and high-fidelity prototype were developed. The most recent iteration has been developed again in Unity2D, based on the aforementioned feedback. All prototypes aimed to provide the experience of system use, putting the prototype user in the role of a video conference participant for a collaborating student group. 
 
