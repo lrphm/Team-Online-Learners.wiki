@@ -28,7 +28,7 @@ In order to identify design opportunities and propose a successful design soluti
 ## Prototypes
 
 The first iteration of Mindful Learning was a low-fidelity paper prototype to allow for efficient testing and rapid feedback.This prototype was evaluated with target users through a design walkthrough in order to further refine our user requirements and understanding of the problem space.
-
+/Users/jessjenkinson/Desktop/Screen Shot 2020-10-15 at 5.06.05 pm.png
 PAPER PROTOTYPE IMAGE 
 
 Following a paper prototype user testing session and the Week 8 Stand-up, we received insightful feedback that led us to focus on addressing the following points:
