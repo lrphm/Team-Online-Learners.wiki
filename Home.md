@@ -41,7 +41,7 @@ In response to the feedback, the core concept experienced high-level changes whi
 MID-FID PROTOTYPE IMAGE
 
 Interface mockups which incorporated the design changes were also created as a guide for the functional prototype design. 
-[Imgur](https://imgur.com/QbhDsHn.png)
+![Imgur](https://imgur.com/QbhDsHn.png)
 
 We again received constructive feedback from user testing sessions and the Week 10 Stand-up that further refined our future areas for further consideration. Some concerns remained from the previous iteration such as privacy issues and the emotional state presentation. The complete list of areas warranting further consideration for the next phase was developed after an analysis of the evaluation results:
 * Provide information to inform users on what the system actually detects
