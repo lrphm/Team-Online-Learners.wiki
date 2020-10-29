@@ -21,6 +21,8 @@ Mindful Learning aims to enhance and encourage emotional awareness for students 
 ## Design Process
 
 Throughout the project, an iterative design process was adopted to ensure a well-informed and comprehensive solution. The process followed the stages of empathise, ideate, design, prototype and test, which were consistently revisited when research suggested conceptual or design changes were needed.
+![Imgur](https://imgur.com/OwTTtzU.png)
+
 
 ## Research
 Initial research revealed the important role emotions play in student engagement in mCSCL contexts, including the benefits of emotional awareness amongst collaborating group members. Further research concerned enhancing student learning experience, engagement and retention in eLearning via the use of technology. This academic research exposed various pedagogical considerations regarding student emotions, the multiple influences on students’ emotional state and how this impacts engagement and learning outcomes.
