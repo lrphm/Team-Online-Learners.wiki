@@ -37,10 +37,10 @@ Following a paper prototype user testing session and the Week 8 Stand-up, we rec
 
 In response to the feedback, the core concept experienced high-level changes which were implemented in a medium-fidelity prototype produced in Unity2D, with the intended system interface and basic functionality. 
 
-![Imgur](https://imgur.com/AF1mJvk)
+![Imgur](https://imgur.com/AF1mJvk.png)
 
 Interface mockups which incorporated the design changes were also created as a guide for the functional prototype design. 
-![Imgur](https://imgur.com/F0rxkoA)
+![Imgur](https://imgur.com/F0rxkoA.png)
 
 We again received constructive feedback from user testing sessions and the Week 10 Stand-up that further refined our future areas for further consideration. Some concerns remained from the previous iteration such as privacy issues and the emotional state presentation. The complete list of areas warranting further consideration for the next phase was developed after an analysis of the evaluation results:
 * Provide information to inform users on what the system actually detects
@@ -49,18 +49,20 @@ We again received constructive feedback from user testing sessions and the Week 
 * Continue to explore emotional spike ‘notification’
 
 These areas guided the final design phase, where a revised interface mockup and high-fidelity prototype were developed. The revised mockup aimed to address previous feedback and act as a guide for any functional changes. 
-![Imgur](https://imgur.com/Cbo7D3V)
+![Imgur](https://imgur.com/Cbo7D3V.png)
 
 The most recent iteration has been developed again in Unity2D, based on the aforementioned feedback. All prototypes aimed to provide the experience of system use, putting the prototype user in the role of a video conference participant for a collaborating student group. 
-![Imgur](https://imgur.com/oMAqunl)
+![Imgur](https://imgur.com/oMAqunl.png)
 
 
 ## Testing
 
 Each prototype, being a reflection of our conceptual model and understanding of the problem space at the time of its development, was thoroughly tested via user evaluations with target users. Testing was conducted to assess alignment between our conceptual model and users’ mental model of the system, identify UX issues such as poor usability and findability, and, most importantly, further explore and refine our understanding of the problem space and its inherent  complex and diverse social and mobile issues.  In line with the design thinking and interaction design process, our prototype testing findings were used to accordingly revise our understanding of the problem space, its inherent social and mobile issues and the derivative system requirements, conceptual model and design.
-![Imgur](https://imgur.com/Jbr9xFN)
+![Imgur](https://imgur.com/Jbr9xFN.png)
 
-## Relevant Theory
+## Location Framework
+
+The implementation of the Location Framework has been intended as a guide of considerations that should be made when designing for a space that is location dependent. Through employing this framework, our team has had clear direction when tackling this design space of eLearning and how emotions can positively influence the way in which peers collaborate in a group setting online. Due to the focus area of remote learning, Mindful Learning is a concept that inherently adopts social and mobile technology theory. 
 
 ## Limitations
 Due to the complex, divisive, unfamiliar and personal nature of this emotional communication paradigm, we needed to constantly explore the problem space and refine our understanding by exposing target users to possible solutions and getting their feedback. We attempted to address this by utilizing the design walkthrough evaluation method when testing prototypes which allowed flexibility. Regardless, we still received extremely polarising feedback from target users which meant that significant consideration, and at times compromise, was needed when designing a solution and many aspects of the concept were unable to be sufficiently explored. 
