@@ -28,8 +28,7 @@ In order to identify design opportunities and propose a successful design soluti
 ## Prototypes
 
 The first iteration of Mindful Learning was a low-fidelity paper prototype to allow for efficient testing and rapid feedback.This prototype was evaluated with target users through a design walkthrough in order to further refine our user requirements and understanding of the problem space.
-/Users/jessjenkinson/Desktop/Screen Shot 2020-10-15 at 5.06.05 pm.png
-PAPER PROTOTYPE IMAGE 
+![Imgur](https://imgur.com/beLTag7)
 
 Following a paper prototype user testing session and the Week 8 Stand-up, we received insightful feedback that led us to focus on addressing the following points:
 * Revised presentation of emotional state 
@@ -38,10 +37,10 @@ Following a paper prototype user testing session and the Week 8 Stand-up, we rec
 
 In response to the feedback, the core concept experienced high-level changes which were implemented in a medium-fidelity prototype produced in Unity2D, with the intended system interface and basic functionality. 
 
-MID-FID PROTOTYPE IMAGE
+![Imgur](https://imgur.com/AF1mJvk)
 
 Interface mockups which incorporated the design changes were also created as a guide for the functional prototype design. 
-![Imgur](https://imgur.com/QbhDsHn.png)
+![Imgur](https://imgur.com/F0rxkoA)
 
 We again received constructive feedback from user testing sessions and the Week 10 Stand-up that further refined our future areas for further consideration. Some concerns remained from the previous iteration such as privacy issues and the emotional state presentation. The complete list of areas warranting further consideration for the next phase was developed after an analysis of the evaluation results:
 * Provide information to inform users on what the system actually detects
@@ -49,12 +48,17 @@ We again received constructive feedback from user testing sessions and the Week 
 * Continue to focus on in-meeting reporting 
 * Continue to explore emotional spike ‘notification’
 
-These areas guided the final design phase, where a revised interface mockup and high-fidelity prototype were developed. The most recent iteration has been developed again in Unity2D, based on the aforementioned feedback. All prototypes aimed to provide the experience of system use, putting the prototype user in the role of a video conference participant for a collaborating student group. 
+These areas guided the final design phase, where a revised interface mockup and high-fidelity prototype were developed. The revised mockup aimed to address previous feedback and act as a guide for any functional changes. 
+![Imgur](https://imgur.com/Cbo7D3V)
+
+The most recent iteration has been developed again in Unity2D, based on the aforementioned feedback. All prototypes aimed to provide the experience of system use, putting the prototype user in the role of a video conference participant for a collaborating student group. 
+![Imgur](https://imgur.com/oMAqunl)
 
 
 ## Testing
 
 Each prototype, being a reflection of our conceptual model and understanding of the problem space at the time of its development, was thoroughly tested via user evaluations with target users. Testing was conducted to assess alignment between our conceptual model and users’ mental model of the system, identify UX issues such as poor usability and findability, and, most importantly, further explore and refine our understanding of the problem space and its inherent  complex and diverse social and mobile issues.  In line with the design thinking and interaction design process, our prototype testing findings were used to accordingly revise our understanding of the problem space, its inherent social and mobile issues and the derivative system requirements, conceptual model and design.
+![Imgur](https://imgur.com/Jbr9xFN)
 
 ## Relevant Theory
 
