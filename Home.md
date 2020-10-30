@@ -97,3 +97,6 @@ Carl
 
 Jason
 
+
+### References
+World Economic Forum. (2020, April 29). The rise of online learning during the COVID-19 pandemic. World Economic Forum. https://www.weforum.org/agenda/2020/04/coronavirus-education-global-covid19-online-digital-learning/
