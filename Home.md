@@ -3,8 +3,8 @@ Welcome to the Team-Online-Learners wiki!
 ### Resources
 Conference poster: https://drive.google.com/file/d/1Qq8kUWi25Z-bXRRtr9E43OkSySsAtKcd/view?usp=sharing
 <br> Website:
-Documentation:
-Prototype:
+<br> Documentation:
+<br> Prototype:
 
 ## Problem Space
 
