@@ -1,16 +1,16 @@
 Welcome to the Team-Online-Learners wiki!
 
 ### Resources
-Conference poster: https://drive.google.com/file/d/1Qq8kUWi25Z-bXRRtr9E43OkSySsAtKcd/view?usp=sharing
+Conference poster: https://drive.google.com/file/d/1FikbZ3KZgtrq-Ko9kpyyiDHZN7MBFwR6/view?usp=sharing
 <br> Website:
 <br> Documentation:
 <br> Prototype:
 
 ## Problem Space
 
-eLearning has become increasingly more centric in society due to COVID-19, with over 1.2 billion students out of the classroom globally (World Economic Forum, 2020). However, compared to traditional face-to-face education delivery, current eLearning solutions suffer from the same limitations and shortcomings afflicting the modern mobile Computer-Supported Collaborative Learning (mCSCL) paradigm, such as engagement, accessibility, support for pedagogical practices, communicative nuances and emotional awareness. 
+eLearning has become increasingly more centric in society due to COVID-19, with over 1.2 billion students out of the classroom globally (World Economic Forum, 2020). However, compared to traditional face-to-face education delivery, current eLearning solutions suffer from the same limitations and shortcomings afflicting the modern mobile Computer-Supported Collaborative Learning (mCSCL) paradigm, such as engagement, accessibility, support for pedagogical practices, communicative nuances and emotional awareness. <br> 
 
-A further exploration of academic literature pertaining to emotion in learning contexts revealed that a student’s learning is substantially improved while in a state of positive emotional valence and when they perceive their learning context as supportive of emotional expression. Moreover, this research illuminated the benefits of emotional awareness in collaborative contexts, where groups learn and collaborate more effectively when members can identify, understand and address counter-productive emotional states in each other.
+A further exploration of academic literature pertaining to emotion in learning contexts revealed that a student’s learning is substantially improved while in a state of positive emotional valence and when they perceive their learning context as supportive of emotional expression. Moreover, this research illuminated the benefits of emotional awareness in collaborative contexts, where groups learn and collaborate more effectively when members can identify, understand and address counter-productive emotional states in each other.<br> 
 
 Field research, characterised by interviews and focus groups, yielded mixed results, however there was sufficient evidence that enough students regard emotional awareness in remote collaborative contexts as beneficial and important. It was found that the conveyance of physical cues and emotionally communicative subtleties was considered diminished in remote collaborative contexts. These findings served to confirm the presence of design opportunities in the space, where our overall problem space can be described thusly: supporting emotional awareness in mCSCL contexts.      
 
@@ -20,12 +20,12 @@ Mindful Learning aims to enhance and encourage emotional awareness for students 
 
 ## Design Process
 
-Throughout the project, an iterative design process was adopted to ensure a well-informed and comprehensive solution. The process followed the stages of empathise, ideate, design, prototype and test, which were consistently revisited when research suggested conceptual or design changes were needed.
-![Imgur](https://imgur.com/OwTTtzU.png)
+Throughout the project, an iterative design process was adopted to ensure a well-informed and comprehensive solution. The process followed the stages of empathise, ideate, design, prototype and test, which were consistently revisited when research suggested conceptual or design changes were needed.<br> 
+![Imgur](https://imgur.com/OwTTtzU.png)<br> 
 
 
 ## Research
-Initial research revealed the important role emotions play in student engagement in mCSCL contexts, including the benefits of emotional awareness amongst collaborating group members. Further research concerned enhancing student learning experience, engagement and retention in eLearning via the use of technology. This academic research exposed various pedagogical considerations regarding student emotions, the multiple influences on students’ emotional state and how this impacts engagement and learning outcomes.
+Initial research revealed the important role emotions play in student engagement in mCSCL contexts, including the benefits of emotional awareness amongst collaborating group members. Further research concerned enhancing student learning experience, engagement and retention in eLearning via the use of technology. This academic research exposed various pedagogical considerations regarding student emotions, the multiple influences on students’ emotional state and how this impacts engagement and learning outcomes.<br> 
 
 Multiple user interviews and student-led focus groups were held to gain insight into target user’s opinions, values, needs and frustrations. Initial interviews revealed numerous issues that affect collaborative projects facilitated via eLearning systems. It became clear that a lack of emotional awareness, intelligence, consideration and empathy was resulting in group conflicts, and consequently, a lower standard of work being produced. These collective findings provided us with the foundation for our user requirements, and by extension, the baseline for a technology solution.
 
@@ -35,8 +35,8 @@ In order to identify design opportunities and propose a successful design soluti
 
 ## Prototypes
 
-The first iteration of Mindful Learning was a low-fidelity paper prototype to allow for efficient testing and rapid feedback.This prototype was evaluated with target users through a design walkthrough in order to further refine our user requirements and understanding of the problem space.
-![Imgur](https://imgur.com/beLTag7.png)
+The first iteration of Mindful Learning was a low-fidelity paper prototype to allow for efficient testing and rapid feedback.This prototype was evaluated with target users through a design walkthrough in order to further refine our user requirements and understanding of the problem space.<br> 
+![Imgur](https://imgur.com/beLTag7.png)<br> 
 
 Following a paper prototype user testing session and the Week 8 Stand-up, we received insightful feedback that led us to focus on addressing the following points:
 * Revised presentation of emotional state 
@@ -44,11 +44,12 @@ Following a paper prototype user testing session and the Week 8 Stand-up, we rec
 * Some form of guidance on how to respond to emotional spikes
 
 In response to the feedback, the core concept experienced high-level changes which were implemented in a medium-fidelity prototype produced in Unity2D, with the intended system interface and basic functionality. 
+<br> 
+![Imgur](https://imgur.com/AF1mJvk.png)<br> 
 
-![Imgur](https://imgur.com/AF1mJvk.png)
-
-Interface mockups which incorporated the design changes were also created as a guide for the functional prototype design. 
+Interface mockups which incorporated the design changes were also created as a guide for the functional prototype design. <br> 
 ![Imgur](https://imgur.com/F0rxkoA.png)
+<br> 
 
 We again received constructive feedback from user testing sessions and the Week 10 Stand-up that further refined our future areas for further consideration. Some concerns remained from the previous iteration such as privacy issues and the emotional state presentation. The complete list of areas warranting further consideration for the next phase was developed after an analysis of the evaluation results:
 * Provide information to inform users on what the system actually detects
@@ -56,17 +57,17 @@ We again received constructive feedback from user testing sessions and the Week 
 * Continue to focus on in-meeting reporting 
 * Continue to explore emotional spike ‘notification’
 
-These areas guided the final design phase, where a revised interface mockup and high-fidelity prototype were developed. The revised mockup aimed to address previous feedback and act as a guide for any functional changes. 
-![Imgur](https://imgur.com/Cbo7D3V.png)
+These areas guided the final design phase, where a revised interface mockup and high-fidelity prototype were developed. The revised mockup aimed to address previous feedback and act as a guide for any functional changes. <br> 
+![Imgur](https://imgur.com/Cbo7D3V.png)<br> 
 
-The most recent iteration has been developed again in Unity2D, based on the aforementioned feedback. All prototypes aimed to provide the experience of system use, putting the prototype user in the role of a video conference participant for a collaborating student group. 
-![Imgur](https://imgur.com/oMAqunl.png)
+The most recent iteration has been developed again in Unity2D, based on the aforementioned feedback. All prototypes aimed to provide the experience of system use, putting the prototype user in the role of a video conference participant for a collaborating student group. <br> 
+![Imgur](https://imgur.com/oMAqunl.png)<br> 
 
 
 ## Testing
 
-Each prototype, being a reflection of our conceptual model and understanding of the problem space at the time of its development, was thoroughly tested via user evaluations with target users. Testing was conducted to assess alignment between our conceptual model and users’ mental model of the system, identify UX issues such as poor usability and findability, and, most importantly, further explore and refine our understanding of the problem space and its inherent  complex and diverse social and mobile issues.  In line with the design thinking and interaction design process, our prototype testing findings were used to accordingly revise our understanding of the problem space, its inherent social and mobile issues and the derivative system requirements, conceptual model and design.
-![Imgur](https://imgur.com/Jbr9xFN.png)
+Each prototype, being a reflection of our conceptual model and understanding of the problem space at the time of its development, was thoroughly tested via user evaluations with target users. Testing was conducted to assess alignment between our conceptual model and users’ mental model of the system, identify UX issues such as poor usability and findability, and, most importantly, further explore and refine our understanding of the problem space and its inherent  complex and diverse social and mobile issues.  In line with the design thinking and interaction design process, our prototype testing findings were used to accordingly revise our understanding of the problem space, its inherent social and mobile issues and the derivative system requirements, conceptual model and design.<br> 
+![Imgur](https://imgur.com/Jbr9xFN.png)<br> 
 
 ## Location Framework
 
@@ -84,6 +85,7 @@ Jess
 * Facilitate user testing 
 * Analysis of user testing results
 * Interface mockups informed by user feedback 
+* Design documentation
 
 Laura 
 * Initial user research 
