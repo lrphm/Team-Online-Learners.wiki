@@ -1,8 +1,8 @@
 Welcome to the Team-Online-Learners wiki!
 
 ### Resources
-Conference poster:
-Website:
+Conference poster: https://drive.google.com/file/d/1Qq8kUWi25Z-bXRRtr9E43OkSySsAtKcd/view?usp=sharing
+<br> Website:
 Documentation:
 Prototype:
 
