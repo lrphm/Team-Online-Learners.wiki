@@ -93,7 +93,13 @@ Laura
 * Prototype implemented with Unity2D
 
 Carl
-
+* Initial user research
+* Additional desk research (academic literature)
+* Low-fid paper prototype implemented based on initial requirements / understanding of problem space
+* Low-fid paper prototype evaluations
+* Mid-fid prototype implemeted with Unity2D based on revised requirements / understanding of problem space
+* High-fid prototype implemeted with Unity2D based on revised requirements / understanding of problem space
+* High-fid prototype evaluations  
 
 Jason
 
