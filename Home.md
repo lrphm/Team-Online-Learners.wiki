@@ -3,7 +3,7 @@ Welcome to the Team-Online-Learners wiki!
 ### Resources
 Conference poster: https://drive.google.com/file/d/1FikbZ3KZgtrq-Ko9kpyyiDHZN7MBFwR6/view?usp=sharing
 <br> Website: https://teamonlinelearners.site/
-<br> Documentation:
+<br> Documentation: https://drive.google.com/drive/folders/1nYTAPs7EjiuqhFeGVdIJuFXJrfGqijZw?usp=sharing
 <br> Prototype: https://drive.google.com/file/d/1UNf3IWX-QUM4t-EAuVX0bW4gyam9_pWB/view?usp=sharing
 
 ## Problem Space
