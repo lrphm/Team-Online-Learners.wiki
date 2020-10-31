@@ -88,9 +88,11 @@ Jess
 * Design documentation
 
 Laura 
-* Initial user research 
+* Initial user research with tertiary students from Australia and the United States
 * Ran 3 student-led focus groups, and interviews with individual students
-* Prototype implemented with Unity2D
+* Medium and high-fidelity prototype implementation with Unity2D
+* Created www.teamonlinelearners.site
+
 
 Carl
 * Initial user research
