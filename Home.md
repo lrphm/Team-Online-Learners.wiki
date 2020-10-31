@@ -87,6 +87,7 @@ Jess
 * Analysis of user testing results
 * Interface mockups informed by user feedback 
 * Design documentation
+* Created promotional material
 
 Laura 
 * Initial user research with tertiary students from Australia and the United States
