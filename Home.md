@@ -22,7 +22,7 @@ Mindful Learning aims to enhance and encourage emotional awareness for students 
 
 Throughout the project, an iterative design process was adopted to ensure a well-informed and comprehensive solution. The process followed the stages of empathise, ideate, design, prototype and test, which were consistently revisited when research suggested conceptual or design changes were needed.<br> <br> 
 
-![Imgur](https://imgur.com/iD2UO2r.png)<br> 
+![Imgur](https://imgur.com/JtXrKHD.png)<br> 
 
 
 ## Research
