@@ -106,7 +106,14 @@ Carl
 * High-fid prototype evaluations  
 
 Jason
-
+* Initial user research
+* Validating and sourcing target user group
+* Facilitated in user testing
+* Analysis of results 
+* Documentation 
+* Analysing and tabulating user feedback and user testing results in a meaningful way.
+* Implemented the Designing for Location Dependence Framework and evaluating such results.
+* Created the Conceptual Model and refined it throughout the various iterations 
 
 ### References
 World Economic Forum. (2020, April 29). The rise of online learning during the COVID-19 pandemic. World Economic Forum. https://www.weforum.org/agenda/2020/04/coronavirus-education-global-covid19-online-digital-learning/
